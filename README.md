@@ -10,6 +10,8 @@ without leaving your terminal.
 Ships as a single static binary. No runtime, no dependencies, no install step
 beyond dropping the file on your PATH.
 
+![ansi-navi fuzzy search palette listing Ansible playbooks](media/1.jpeg)
+
 ---
 
 ## Features
